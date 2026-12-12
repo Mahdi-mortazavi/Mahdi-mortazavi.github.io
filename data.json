@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:01:09.412Z",
+  "generatedAt": "2026-12-12T09:30:35.764Z",
   "totals": {
-    "stars": 411,
+    "stars": 412,
     "forks": 32,
     "repos": 12,
     "followers": 67,
@@ -18,7 +18,7 @@
       "description": "📱 Share your phone's internet with your PC — Android → Windows reverse tethering over an encrypted WireGuard tunnel. No root, no server, no account."
     },
     "flow": {
-      "stars": 78,
+      "stars": 79,
       "forks": 8,
       "language": "Dart",
       "pushedAt": "2026-11-05T09:40:44Z",
@@ -464,6 +464,10 @@
     {
       "m": "2026-12-11",
       "v": 411
+    },
+    {
+      "m": "2026-12-12",
+      "v": 412
     }
   ],
   "timeline": [
