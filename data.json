@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T00:31:11.606Z",
+  "generatedAt": "2026-12-22T13:57:12.548Z",
   "totals": {
-    "stars": 415,
+    "stars": 416,
     "forks": 33,
     "repos": 12,
     "followers": 68,
-    "last30": 24
+    "last30": 25
   },
   "bio": "Full-Stack Developer × Product Builder × Problem Solver",
   "growthSource": "daily-snapshots",
@@ -32,7 +32,7 @@
       "description": "💎 Sooda — Liquid-glass profit, price & discount calculator. Offline-first PWA, bilingual (EN/FA), zero dependencies on servers."
     },
     "nava": {
-      "stars": 26,
+      "stars": 27,
       "forks": 1,
       "language": "Dart",
       "pushedAt": "2026-11-05T09:41:01Z",
@@ -507,7 +507,7 @@
     },
     {
       "m": "2026-12-22",
-      "v": 415
+      "v": 416
     }
   ],
   "timeline": [
