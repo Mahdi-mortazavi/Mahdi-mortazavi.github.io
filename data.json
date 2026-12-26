@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:58:25.548Z",
+  "generatedAt": "2026-12-26T21:46:54.842Z",
   "totals": {
     "stars": 419,
     "forks": 33,
@@ -14,7 +14,7 @@
       "stars": 271,
       "forks": 22,
       "language": "Kotlin",
-      "pushedAt": "2026-12-26T09:49:17Z",
+      "pushedAt": "2026-12-26T21:40:57Z",
       "description": "📱 Share your phone's internet with your PC — Android → Windows reverse tethering over an encrypted WireGuard tunnel. No root, no server, no account."
     },
     "flow": {
@@ -530,11 +530,20 @@
     {
       "repo": "relay",
       "slug": "relay",
+      "tag": "v2.13.1",
+      "name": "Relay 2.13.1",
+      "at": "2026-12-26T15:24:30Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1",
+      "body": "## Relay 2.13.1 **Windows can connect again.** In 2.13.0 every connection on Windows ended in `ERR_WG_START_FAILED`, with or without a VPN. Update the PC app; a phone on 2.13.0 needs nothing. **A PC can get in when the phone's VPN blocks it.** Relay says on th"
+    },
+    {
+      "repo": "relay",
+      "slug": "relay",
       "tag": "v2.13.0",
       "name": "Relay 2.13.0",
       "at": "2026-12-26T09:49:17Z",
       "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.0",
-      "body": "## Relay 2.13.0 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
+      "body": "## Relay 2.13.0 > [!WARNING] > **Do not use the Windows app of this version: it cannot connect at all.** Use [2.13.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1). The Android app is fine."
     },
     {
       "repo": "relay",
@@ -760,15 +769,6 @@
       "at": "2026-08-25T01:06:36Z",
       "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.6.1",
       "body": "2.6.0 connected Relay's updater for the first time. Testing it on real hardware showed it still could not finish — for two reasons that never appear on a build server, only on the kind of connection Relay is actually used on."
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.6.0",
-      "name": "Relay 2.6.0",
-      "at": "2026-08-24T23:16:27Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.6.0",
-      "body": "Relay could not update itself. That is fixed. ## Updates now actually happen Every piece of the update path existed already — check GitHub, compare versions,"
     },
     {
       "repo": "overrun",
