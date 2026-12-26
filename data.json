@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T05:50:03.424Z",
+  "generatedAt": "2026-12-26T12:58:25.548Z",
   "totals": {
-    "stars": 418,
+    "stars": 419,
     "forks": 33,
     "repos": 12,
     "followers": 68,
-    "last30": 23
+    "last30": 24
   },
   "bio": "Full-Stack Developer × Product Builder × Problem Solver",
   "growthSource": "daily-snapshots",
   "stats": {
     "relay": {
-      "stars": 270,
+      "stars": 271,
       "forks": 22,
       "language": "Kotlin",
-      "pushedAt": "2026-12-26T05:37:16Z",
+      "pushedAt": "2026-12-26T09:49:17Z",
       "description": "📱 Share your phone's internet with your PC — Android → Windows reverse tethering over an encrypted WireGuard tunnel. No root, no server, no account."
     },
     "flow": {
@@ -523,10 +523,19 @@
     },
     {
       "m": "2026-12-26",
-      "v": 418
+      "v": 419
     }
   ],
   "timeline": [
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.13.0",
+      "name": "Relay 2.13.0",
+      "at": "2026-12-26T09:49:17Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.0",
+      "body": "## Relay 2.13.0 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
+    },
     {
       "repo": "relay",
       "slug": "relay",
@@ -760,15 +769,6 @@
       "at": "2026-08-24T23:16:27Z",
       "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.6.0",
       "body": "Relay could not update itself. That is fixed. ## Updates now actually happen Every piece of the update path existed already — check GitHub, compare versions,"
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.5.0",
-      "name": "Relay 2.5.0",
-      "at": "2026-08-24T21:13:12Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.5.0",
-      "body": "## Relay 2.5.0 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
     },
     {
       "repo": "overrun",
