@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T22:14:31.145Z",
+  "generatedAt": "2026-12-28T06:23:52.310Z",
   "totals": {
-    "stars": 419,
+    "stars": 420,
     "forks": 33,
     "repos": 12,
     "followers": 69,
-    "last30": 23
+    "last30": 21
   },
   "bio": "Full-Stack Developer × Product Builder × Problem Solver",
   "growthSource": "daily-snapshots",
   "stats": {
     "relay": {
-      "stars": 271,
+      "stars": 272,
       "forks": 22,
       "language": "Kotlin",
-      "pushedAt": "2026-12-27T22:05:34Z",
-      "description": "📱 Share your phone's internet with your PC — Android → Windows reverse tethering over an encrypted WireGuard tunnel. No root, no server, no account."
+      "pushedAt": "2026-12-28T05:22:08Z",
+      "description": "Share your Android phone's internet, even its VPN, with your Windows PC. Every app, over an encrypted WireGuard tunnel. No root, no server, no account."
     },
     "flow": {
       "stars": 78,
@@ -528,9 +528,49 @@
     {
       "m": "2026-12-27",
       "v": 419
+    },
+    {
+      "m": "2026-12-28",
+      "v": 420
     }
   ],
   "timeline": [
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.14.1",
+      "name": "Relay 2.14.1: the final 2.14",
+      "at": "2026-12-28T04:43:24Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.1",
+      "body": "<div align=\"center\"> <img src=\"https://raw.githubusercontent.com/Mahdi-mortazavi/relay/v2.14.1/docs/assets/online-en.jpg\" alt=\"Relay 2.14 connected, on the phone and on the PC\" width=\"100%\"> </div>"
+    },
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.14.0",
+      "name": "Relay 2.14.0: your PC gets past strict VPNs",
+      "at": "2026-12-28T01:38:17Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0",
+      "body": "<div align=\"center\"> <img src=\"https://raw.githubusercontent.com/Mahdi-mortazavi/relay/v2.14.0/docs/assets/online-en.jpg\" alt=\"Relay 2.14 connected, on the phone and on the PC\" width=\"100%\"> </div>"
+    },
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.14.0-beta.5",
+      "name": "Relay 2.14.0-beta.5",
+      "at": "2026-12-28T00:13:24Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.5",
+      "body": "## Relay 2.14.0-beta.5: a test version > **For testers.** The automatic tests pass, but what is new here has not been tried on a real phone yet. If you just want Relay to work, use [2.13.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1). This v"
+    },
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.14.0-beta.4",
+      "name": "Relay 2.14.0-beta.4",
+      "at": "2026-12-27T22:26:14Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.0-beta.4",
+      "body": "## Relay 2.14.0-beta.4: a test version > **For testers.** The automatic tests pass, but what is new here has not been tried on a real phone yet. If you just want Relay to work, use [2.13.1](https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.13.1). This v"
+    },
     {
       "repo": "relay",
       "slug": "relay",
@@ -728,42 +768,6 @@
       "at": "2026-09-12T20:50:51Z",
       "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.3",
       "body": "## Relay 2.8.3 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.2",
-      "name": "Relay 2.8.2",
-      "at": "2026-09-12T19:40:09Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.2",
-      "body": "## Relay 2.8.2 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.1",
-      "name": "Relay 2.8.1",
-      "at": "2026-09-10T00:37:39Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.1",
-      "body": "## Relay 2.8.1 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.0",
-      "name": "Relay 2.8.0",
-      "at": "2026-09-07T05:20:43Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.0",
-      "body": "## Relay 2.8.0 # 🔌 Now it works over the USB cable **Plug the phone into your laptop. Relay notices, and takes you to the one switch you have to flip.**"
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.7.1",
-      "name": "Relay 2.7.1",
-      "at": "2026-08-27T12:28:13Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.7.1",
-      "body": "یک باگ که به‌عنوان مشکل فیلترشکن گزارش شد، و فیلترشکن اصلاً مقصرش نبود. ## پیام «اجازه می‌دهید؟» حالا به شما می‌رسد گزارش این بود: وقتی روی گوشی VPN روشن است و از کامپیوتر Connect می‌زنید، پیام تأیید"
     },
     {
       "repo": "purify",
