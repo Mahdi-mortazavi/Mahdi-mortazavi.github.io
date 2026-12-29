@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T07:01:38.338Z",
+  "generatedAt": "2026-12-29T19:55:50.683Z",
   "totals": {
-    "stars": 427,
+    "stars": 429,
     "forks": 33,
     "repos": 12,
-    "followers": 72,
-    "last30": 27
+    "followers": 73,
+    "last30": 29
   },
   "bio": "Full-Stack Developer × Product Builder × Problem Solver",
   "growthSource": "daily-snapshots",
   "stats": {
     "relay": {
-      "stars": 278,
+      "stars": 280,
       "forks": 22,
       "language": "Kotlin",
-      "pushedAt": "2026-12-28T05:22:08Z",
+      "pushedAt": "2026-12-29T19:34:23Z",
       "description": "Share your Android phone's internet, even its VPN, with your Windows PC. Every app, over an encrypted WireGuard tunnel. No root, no server, no account."
     },
     "flow": {
@@ -535,10 +535,28 @@
     },
     {
       "m": "2026-12-29",
-      "v": 427
+      "v": 429
     }
   ],
   "timeline": [
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.15.0",
+      "name": "Relay 2.15.0: finds out what is wrong, and installs from the phone",
+      "at": "2026-12-29T17:12:53Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.0",
+      "body": "## Relay finds out what is wrong, and gets onto a PC without internet **[فارسی پایین‌تر](#fa)** - **Check the connection.** One button in Settings looks at every step (network, phone, internet, site names) and says which one fails and what to do. On the PC it "
+    },
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.14.2",
+      "name": "Relay 2.14.2",
+      "at": "2026-12-29T13:02:18Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.14.2",
+      "body": "## A lost connection shows up in seconds **[فارسی پایین‌تر](#fa)** - **\"Connected\" no longer lingers after the phone is cut off.** This happened, for example, when the phone's VPN was changed for one that lets no PC in: the PC went on saying \"Connected\" for up"
+    },
     {
       "repo": "relay",
       "slug": "relay",
@@ -754,24 +772,6 @@
       "at": "2026-09-15T13:49:39Z",
       "url": "https://github.com/Mahdi-mortazavi/sooda/releases/tag/v1.3.0",
       "body": "### Added - **Real-profit lens (سود واقعی):** a \"when does the money come back?\" row on the profit and sell calculators. Pick a delay and Sooda shows nominal profit beside **real** profit — what is left once you have bought the same goods again — with a health"
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.4",
-      "name": "Relay 2.8.4",
-      "at": "2026-09-12T21:29:42Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.4",
-      "body": "## Relay 2.8.4\r \r **Share your phone's internet with your PC.** Tap *Start Sharing* on\r"
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.3",
-      "name": "Relay 2.8.3",
-      "at": "2026-09-12T20:50:51Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.3",
-      "body": "## Relay 2.8.3 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
     },
     {
       "repo": "purify",
