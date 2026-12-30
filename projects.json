@@ -6,6 +6,7 @@
   "role": "Full-Stack Developer · Product Builder · Problem Solver",
   "sameAs": [
    "https://github.com/Mahdi-mortazavi",
+   "https://www.linkedin.com/in/mahdimortazavidev",
    "https://t.me/Mahdi_mortazavi1",
    "https://t.me/Startup_legend"
   ]
@@ -89,6 +90,97 @@
      "a": "relay targets Windows 10 and Windows 11. The installer is published on the GitHub releases page; the desktop side is written in C# and the tunnel layer in Go.",
      "qFa": "ریلی از کدام نسخه‌های ویندوز پشتیبانی می‌کند؟",
      "aFa": "ریلی برای ویندوز ۱۰ و ۱۱ ساخته شده است. نصب‌کننده در صفحه‌ی انتشارهای گیت‌هاب منتشر می‌شود؛ سمت دسکتاپ با سی‌شارپ و لایه‌ی تونل با Go نوشته شده است."
+    }
+   ]
+  },
+  {
+   "slug": "angaros",
+   "repo": "angaros",
+   "name": "Angaros",
+   "icon": "🕊️",
+   "accent": "#2BB3C0",
+   "tagline": "Your phone, for your AI agents.",
+   "taglineFa": "گوشی‌ات، برای ایجنت‌های هوش مصنوعی‌ات",
+   "os": "Android, Windows, macOS, Linux",
+   "lang": "Python, Kotlin",
+   "desc": "An open-source MCP server that gives Claude, Codex, Cursor and other AI agents your Android phone's SMS, OTP codes, contacts and call log, through an encrypted relay you host yourself.",
+   "descFa": "یک MCP سرور متن‌باز که پیامک‌ها، کدهای یکبارمصرف، مخاطبان و تماس‌های گوشی اندرویدت را به Claude، Codex، Cursor و ایجنت‌های دیگر می‌دهد؛ از راه یک رله‌ی رمزشده که خودت میزبانش هستی.",
+   "tags": [
+    "MCP server",
+    "End-to-end encrypted",
+    "Self-hosted",
+    "Open source"
+   ],
+   "media": [
+    {
+     "type": "image",
+     "src": "/assets/shots/angaros/home.webp",
+     "w": 784,
+     "h": 1700,
+     "thumb": "/assets/shots/angaros/home-800.webp",
+     "alt": "Angaros home screen: connected to the computer, with today's counters for received and sent messages.",
+     "altFa": "صفحه‌ی اصلی آنگاروس: متصل به کامپیوتر، با شمارنده‌های پیام‌های امروز.",
+     "caption": "Home: is the computer connected, and what happened today. All data in these screens is invented.",
+     "captionFa": "خانه: کامپیوتر وصل است یا نه و امروز چه گذشته. همه‌ی داده‌های این تصویرها ساختگی است."
+    },
+    {
+     "type": "image",
+     "src": "/assets/shots/angaros/messages.webp",
+     "w": 784,
+     "h": 1700,
+     "thumb": "/assets/shots/angaros/messages-800.webp",
+     "alt": "Angaros message feed with messages classified by type and a copy button on one-time codes.",
+     "altFa": "فهرست پیام‌های آنگاروس با دسته‌بندی و دکمه‌ی کپی روی کدهای یکبارمصرف.",
+     "caption": "Messages are sorted by kind, and a one-time code is one tap away.",
+     "captionFa": "پیام‌ها دسته‌بندی می‌شوند و کد یکبارمصرف با یک لمس کپی می‌شود."
+    },
+    {
+     "type": "image",
+     "src": "/assets/shots/angaros/sends.webp",
+     "w": 784,
+     "h": 1700,
+     "thumb": "/assets/shots/angaros/sends-800.webp",
+     "alt": "Angaros list of every SMS sent by an agent, with a verified audit chain.",
+     "altFa": "فهرست همه‌ی پیامک‌هایی که ایجنت‌ها فرستاده‌اند، با زنجیره‌ی ثبتِ تأییدشده.",
+     "caption": "Every text an agent sends is written down, with the agent's name.",
+     "captionFa": "هر پیامکی که ایجنت بفرستد با نام همان ایجنت ثبت می‌شود."
+    },
+    {
+     "type": "image",
+     "src": "/assets/shots/angaros/automations.webp",
+     "w": 784,
+     "h": 1700,
+     "thumb": "/assets/shots/angaros/automations-800.webp",
+     "alt": "Angaros automations screen, a read-only mirror of the rules running on the computer.",
+     "altFa": "صفحه‌ی خودکارسازی‌های آنگاروس، نمایی فقط‌خواندنی از قانون‌های روی کامپیوتر.",
+     "caption": "Automations run on the computer; the phone shows what they are.",
+     "captionFa": "خودکارسازی‌ها روی کامپیوتر اجرا می‌شوند و گوشی نشانشان می‌دهد."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Which AI agents work with Angaros?",
+     "a": "Any client that speaks the Model Context Protocol, including Claude, Codex, Cursor, Gemini CLI and Hermes. Without MCP you can use the REST API, the Python SDK or the command line.",
+     "qFa": "آنگاروس با کدام ایجنت‌ها کار می‌کند؟",
+     "aFa": "با هر کلاینتی که پروتکل MCP را بشناسد؛ از جمله Claude، Codex، Cursor، Gemini CLI و Hermes. بدون MCP هم می‌توانی از REST API، SDK پایتون یا خط فرمان استفاده کنی."
+    },
+    {
+     "q": "Can the relay read my messages?",
+     "a": "No. The phone and your computer share a key through a QR code, and every message is sealed with AES-256-GCM before it leaves the device. The relay, which you deploy to your own Cloudflare account, stores encrypted blobs for at most seven days. It does see a device id, sizes, times and IP addresses.",
+     "qFa": "رله می‌تواند پیام‌هایم را بخواند؟",
+     "aFa": "نه. گوشی و کامپیوتر کلید را با یک کد QR به هم می‌دهند و هر پیام پیش از خروج از دستگاه با AES-256-GCM رمز می‌شود. رله که روی حساب Cloudflare خودت است، فقط داده‌ی رمزشده را حداکثر هفت روز نگه می‌دارد. البته شناسه‌ی دستگاه، حجم، زمان و آدرس IP را می‌بیند."
+    },
+    {
+     "q": "Can an agent text people without me knowing?",
+     "a": "It can send if you give it that tool, but never invisibly. Every send is recorded with the agent's name in a hash-chained log on both the phone and the computer. Use dry_run to see a message before it goes out.",
+     "qFa": "ایجنت می‌تواند بدون اطلاع من پیامک بفرستد؟",
+     "aFa": "اگر این ابزار را به او بدهی می‌تواند بفرستد، ولی نه پنهانی. هر ارسال با نام ایجنت در یک گزارش زنجیره‌ای روی گوشی و کامپیوتر ثبت می‌شود. با dry_run می‌توانی پیام را پیش از ارسال ببینی."
+    },
+    {
+     "q": "Does Angaros work on iPhone?",
+     "a": "No. iOS does not let third-party apps read SMS. Angaros needs Android 8 or newer and a computer with Python 3.10 or newer.",
+     "qFa": "آنگاروس روی آیفون کار می‌کند؟",
+     "aFa": "نه. iOS به اپ‌های دیگر اجازه‌ی خواندن پیامک نمی‌دهد. آنگاروس به اندروید ۸ یا بالاتر و کامپیوتری با پایتون ۳٫۱۰ یا بالاتر نیاز دارد."
     }
    ]
   },

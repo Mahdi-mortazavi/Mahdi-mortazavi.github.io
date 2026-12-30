@@ -100,6 +100,8 @@ const Welcome = () => {
   return (
     <section ref={rootRef} className="welcome" aria-labelledby="welcome-title">
       <h1 id="welcome-title" ref={titleRef} className="welcome-title">
+        {/* The name leads the heading for search engines and screen readers. */}
+        <span className="sr-only">{t("welcome.heading", { name: profile.name })}. </span>
         <Split text={title} weight={WEIGHTS.title.base} split={split} />
       </h1>
       <p ref={subtitleRef} className="welcome-sub">

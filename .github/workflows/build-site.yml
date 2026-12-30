@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          STAGE="index.html fa static images icons files p timeline sitemap.xml robots.txt"
+          STAGE="index.html fa about blog music static images icons files p timeline site-urls.json sitemap.xml robots.txt"
           git add -A $STAGE
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
           git commit -m "🖥️ Build site — $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"

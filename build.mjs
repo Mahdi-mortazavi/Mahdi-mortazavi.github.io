@@ -111,7 +111,7 @@ const mediaLd = p => {
     '@context':'https://schema.org','@type':'VideoObject',
     name:`${p.name} — ${x.caption}`, description:x.alt,
     thumbnailUrl:[ORIGIN + x.poster], contentUrl:ORIGIN + x.mp4,
-    uploadDate:BUILT, width:x.w, height:x.h, isFamilyFriendly:true,
+    uploadDate:'2026-09-02', width:x.w, height:x.h, isFamilyFriendly:true,
     embedUrl:url, contentSize:undefined,
     author:{'@type':'Person',name:person.name,alternateName:person.nameFa,url:person.url},
   }));
@@ -751,25 +751,36 @@ time{display:block;font-size:12.5px;font-weight:600;color:var(--dim);letter-spac
 }
 
 // sitemap + robots
-const urls = [`${ORIGIN}/`, `${ORIGIN}/fa/`, `${ORIGIN}/p/`, `${ORIGIN}/timeline/`, ...projects.map(p => `${ORIGIN}/p/${p.slug}/`)];
-const today = new Date().toISOString().slice(0, 10);
+// About and blog pages are built by os/plugins/site.js, which lists them here.
+let extra = [];
+try { extra = JSON.parse(await readFile('site-urls.json', 'utf8')); } catch { console.log('no site-urls.json yet: about and blog pages left out of the sitemap'); }
+const day = iso => (iso ? String(iso).slice(0, 10) : null);
+const homes = { en: '/', fa: '/fa/' };
+/* lastmod is only useful while it is true: a date that moves every six hours
+   on every page teaches a crawler to ignore it. A project page changes when
+   its repository does; the timeline changes when something ships. */
+const urls = [
+  { path: '/', alternates: homes, priority: 1 },
+  { path: '/fa/', alternates: homes, priority: 1 },
+  { path: '/p/', priority: 0.8 },
+  { path: '/timeline/', priority: 0.6, lastmod: day(live.timeline?.[0]?.date ?? live.timeline?.[0]?.at) },
+  ...projects.map(p => ({ path: `/p/${p.slug}/`, priority: 0.9, lastmod: day(live.stats?.[p.slug]?.pushedAt), media: p.media })),
+  ...extra,
+];
 /* Screenshots are listed as <image:image> so they can rank in Google Images,
    which is a second way into the same pages. */
-const shotsFor = u => {
-  const p = projects.find(x => u === `${ORIGIN}/p/${x.slug}/`);
-  if (!p) return '';
-  return (p.media ?? []).map(x => {
-    const src = x.type === 'video' ? x.poster : x.src;
-    return `\n    <image:image><image:loc>${ORIGIN}${src}</image:loc>` +
-           `<image:title>${esc(x.caption)}</image:title>` +
-           `<image:caption>${esc(x.alt)}</image:caption></image:image>`;
-  }).join('');
-};
+const entry = u => `  <url><loc>${ORIGIN}${u.path}</loc>${
+  Object.entries(u.alternates ?? {}).map(([l, p]) => `\n    <xhtml:link rel="alternate" hreflang="${l}" href="${ORIGIN}${p}"/>`).join('')}${
+  u.alternates?.en ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${u.alternates.en}"/>` : ''}${
+  u.lastmod ? `\n    <lastmod>${u.lastmod}</lastmod>` : ''}\n    <priority>${u.priority.toFixed(1)}</priority>${
+  [...(u.media ?? []).map(x => (x.type === 'video' ? x.poster : x.src)), ...(u.images ?? [])]
+    .map(src => `\n    <image:image><image:loc>${ORIGIN}${src}</image:loc></image:image>`).join('')}\n  </url>`;
 await writeFile('sitemap.xml',
 `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>${i === 0 ? '1.0' : '0.8'}</priority>${shotsFor(u)}</url>`).join('\n')}
+${urls.map(entry).join('\n')}
 </urlset>
 `);
 await writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);

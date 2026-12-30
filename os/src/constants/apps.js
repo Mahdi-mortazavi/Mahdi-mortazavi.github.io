@@ -24,6 +24,20 @@ export const apps = [
     keywords: "about me bio now notes",
   },
   {
+    id: "blog",
+    name: "Blog",
+    icon: "/images/blog.png",
+    window: "blog",
+    keywords: "blog posts writing articles weblog وبلاگ نوشته مقاله",
+  },
+  {
+    id: "music",
+    name: "Music",
+    icon: "/images/music.png",
+    window: "music",
+    keywords: "music player songs playlist listen موزیک آهنگ پخش",
+  },
+  {
     id: "photos",
     name: "Photos",
     icon: "/images/photos.png",
@@ -103,6 +117,8 @@ export const dockLayout = [
   "finder",
   "safari",
   "notes",
+  "blog",
+  "music",
   "photos",
   "terminal",
   "vscode",
@@ -120,7 +136,9 @@ export const dockLayout = [
 // iOS home screen.
 export const mobileHomeApps = [
   "safari",
+  "blog",
   "notes",
+  "music",
   "photos",
   "finder",
   "terminal",
@@ -137,6 +155,7 @@ export const mobileDockApps = ["safari", "notes", "contact", "mail"];
 export const menuLinks = [
   { id: "about", window: "notes" },
   { id: "projects", window: "safari" },
+  { id: "blog", window: "blog" },
   { id: "resume", window: "resume" },
   { id: "contact", window: "contact" },
 ];
@@ -146,6 +165,8 @@ export const windowTitles = {
   finder: "Finder",
   safari: "Safari",
   notes: "Notes",
+  blog: "Blog",
+  music: "Music",
   photos: "Photos",
   terminal: "Terminal",
   vscode: "Code",
@@ -162,6 +183,8 @@ export const windowToApp = {
   finder: "finder",
   safari: "safari",
   notes: "notes",
+  blog: "blog",
+  music: "music",
   photos: "photos",
   terminal: "terminal",
   vscode: "vscode",

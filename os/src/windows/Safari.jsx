@@ -16,7 +16,7 @@ import ProjectDetail from "../components/safari/ProjectDetail";
 import { getProject } from "#constants";
 import useUiStore from "#store/ui";
 import { useContent } from "../i18n/content";
-import { useLocale, useT } from "../i18n";
+import { useT } from "../i18n";
 import { useBackLayer } from "../hooks/useBackLayer";
 
 const HOST = "mahdi-mortazavi.github.io";
@@ -32,7 +32,6 @@ const newTab = (page = INDEX) => ({ id: ++tabSeq, history: [page], index: 0 });
 const Safari = ({ data, openCount }) => {
   const { isMobile, isVisible } = useWindowContext();
   const tr = useT();
-  const locale = useLocale();
   const { projects } = useContent();
   const pageTitle = (p) =>
     p.type === "project"
@@ -108,7 +107,9 @@ const Safari = ({ data, openCount }) => {
   };
 
   const share = async () => {
-    const url = `https://${HOST}${locale === "fa" ? "/fa/" : "/"}#${pagePath(page)}`;
+    // The crawlable page: it has its own preview card and links back here.
+    const slug = pagePath(page).split("/")[2];
+    const url = `https://${HOST}/p/${slug ? `${slug}/` : ""}`;
     try {
       if (isMobile && navigator.share) {
         await navigator.share({ title: pageTitle(page), url });
