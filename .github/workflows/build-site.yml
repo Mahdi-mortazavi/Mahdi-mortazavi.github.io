@@ -22,6 +22,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        # The sync job may have pushed while this one waited its turn: build
+        # from main as it is now, not from the commit that triggered the run.
+        with: { ref: main }
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -46,9 +49,17 @@ jobs:
           STAGE="index.html fa about blog music static images icons files p timeline site-urls.json sitemap.xml robots.txt"
           git add -A $STAGE
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
-          git commit -m "🖥️ Build site — $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"
+          MSG="🖥️ Build site — $(TZ=Asia/Tehran date +'%Y-%m-%d %H:%M') Tehran"
+          git commit -m "$MSG"
           for attempt in 1 2 3; do
             git push && exit 0
-            git pull --rebase origin main
+            echo "push rejected: replaying the built files on top of latest main"
+            git fetch origin main
+            # Generated files, so ours win; a rebase would only ever conflict.
+            # Mixed, not soft: a soft reset would also undo what others pushed.
+            git reset -q origin/main
+            git add -A $STAGE
+            if git diff --cached --quiet; then echo "Already published."; exit 0; fi
+            git commit -m "$MSG"
           done
           echo "::error::could not push after 3 attempts"; exit 1

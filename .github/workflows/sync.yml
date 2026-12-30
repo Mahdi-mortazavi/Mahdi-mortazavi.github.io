@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
 
@@ -58,7 +59,8 @@ jobs:
             git fetch origin main
             # These files are a freshly generated snapshot, so ours wins wholesale;
             # merging two runs' timestamps would only ever conflict.
-            git reset --soft origin/main
+            # Mixed, not soft: a soft reset would also undo what others pushed.
+            git reset -q origin/main
             git add $STAGE
             if git diff --cached --quiet; then
               echo "Another run already published this."
