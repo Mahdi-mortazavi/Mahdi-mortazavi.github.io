@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T19:55:50.683Z",
+  "generatedAt": "2026-12-30T01:27:20.345Z",
   "totals": {
     "stars": 429,
     "forks": 33,
     "repos": 12,
     "followers": 73,
-    "last30": 29
+    "last30": 28
   },
   "bio": "Full-Stack Developer × Product Builder × Problem Solver",
   "growthSource": "daily-snapshots",
@@ -14,8 +14,15 @@
       "stars": 280,
       "forks": 22,
       "language": "Kotlin",
-      "pushedAt": "2026-12-29T19:34:23Z",
+      "pushedAt": "2026-12-29T20:21:36Z",
       "description": "Share your Android phone's internet, even its VPN, with your Windows PC. Every app, over an encrypted WireGuard tunnel. No root, no server, no account."
+    },
+    "angaros": {
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-21T07:08:42Z",
+      "description": "Your phone, for your AI agents: SMS, OTP codes, contacts and call log for Claude, Hermes, Codex and any MCP client. E2E encrypted, self-hosted relay."
     },
     "flow": {
       "stars": 78,
@@ -536,9 +543,22 @@
     {
       "m": "2026-12-29",
       "v": 429
+    },
+    {
+      "m": "2026-12-30",
+      "v": 429
     }
   ],
   "timeline": [
+    {
+      "repo": "relay",
+      "slug": "relay",
+      "tag": "v2.15.1",
+      "name": "Relay 2.15.1: starts at once, and says when a VPN is in the way",
+      "at": "2026-12-29T20:20:54Z",
+      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.15.1",
+      "body": "## Faster to start, and it says when a VPN gets in the way **[فارسی پایین‌تر](#fa)** What a tester found in 2.15.0. **Update both the phone and the PC.**"
+    },
     {
       "repo": "relay",
       "slug": "relay",
@@ -640,7 +660,7 @@
     },
     {
       "repo": "angaros",
-      "slug": null,
+      "slug": "angaros",
       "tag": "v3.1.0",
       "name": "v3.1.0",
       "at": "2026-11-05T09:38:46Z",
@@ -649,7 +669,7 @@
     },
     {
       "repo": "angaros",
-      "slug": null,
+      "slug": "angaros",
       "tag": "v3.0.3",
       "name": "v3.0.3",
       "at": "2026-11-02T14:43:48Z",
@@ -727,15 +747,6 @@
       "at": "2026-09-16T09:06:41Z",
       "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.6",
       "body": "## Relay 2.8.6 **Share your phone's internet with your PC.** Tap *Start Sharing* on the phone, click your phone in the list on the PC, tap *Allow*."
-    },
-    {
-      "repo": "relay",
-      "slug": "relay",
-      "tag": "v2.8.5",
-      "name": "Relay 2.8.5",
-      "at": "2026-09-16T06:35:21Z",
-      "url": "https://github.com/Mahdi-mortazavi/relay/releases/tag/v2.8.5",
-      "body": "## Relay 2.8.5\r \r **Share your phone's internet with your PC.** Tap *Start Sharing* on\r"
     },
     {
       "repo": "sooda",
