@@ -633,7 +633,9 @@ a.back{color:#8A93A3;text-decoration:none;font-size:14px;font-weight:600}
 <p class="s">Everything I build in the open — by <b>Mahdi Mortazavi</b> <bdi>(مهدی مرتضوی)</bdi>.</p>
 <ul>
 ${list}
-</ul></main></body></html>`);
+</ul>
+<p class="s" style="margin-top:28px">Also free: <a href="/Mahdi-mortazavi/dots/" style="color:#fff">Dots, an animated GitHub profile README with your name</a> <bdi>(<a href="/Mahdi-mortazavi/dots/fa/" style="color:#fff" lang="fa">هدر متحرک پروفایل گیت‌هاب</a>)</bdi></p>
+</main></body></html>`);
 
 
 /* ── Build-in-public timeline: one dated entry per release. Fresh, indexable
@@ -755,7 +757,7 @@ time{display:block;font-size:12.5px;font-weight:600;color:var(--dim);letter-spac
 let extra = [];
 try { extra = JSON.parse(await readFile('site-urls.json', 'utf8')); } catch { console.log('no site-urls.json yet: about and blog pages left out of the sitemap'); }
 const day = iso => (iso ? String(iso).slice(0, 10) : null);
-const homes = { en: '/', fa: '/fa/' };
+const homes = { en: '/', fa: '/fa/' }, dots = { en: '/Mahdi-mortazavi/dots/', fa: '/Mahdi-mortazavi/dots/fa/' };
 /* lastmod is only useful while it is true: a date that moves every six hours
    on every page teaches a crawler to ignore it. A project page changes when
    its repository does; the timeline changes when something ships. */
@@ -766,6 +768,9 @@ const urls = [
   { path: '/timeline/', priority: 0.6, lastmod: day(live.timeline?.[0]?.date ?? live.timeline?.[0]?.at) },
   ...projects.map(p => ({ path: `/p/${p.slug}/`, priority: 0.9, lastmod: day(live.stats?.[p.slug]?.pushedAt), media: p.media })),
   ...extra,
+  // Dots is published from the profile repository, on this same host.
+  { path: '/Mahdi-mortazavi/dots/', alternates: dots, priority: 0.9, lastmod: '2026-12-30' },
+  { path: '/Mahdi-mortazavi/dots/fa/', alternates: dots, priority: 0.9, lastmod: '2026-12-30' },
 ];
 /* Screenshots are listed as <image:image> so they can rank in Google Images,
    which is a second way into the same pages. */
@@ -783,7 +788,7 @@ await writeFile('sitemap.xml',
 ${urls.map(entry).join('\n')}
 </urlset>
 `);
-await writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
+await writeFile('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\nSitemap: ${ORIGIN}/Mahdi-mortazavi/sitemap.xml\n`);
 
 /* index.html is hand-written, so the font block is delimited and rewritten
    here — one source of truth, no drift between it and the built pages. */

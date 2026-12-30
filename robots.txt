@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mahdi-mortazavi.github.io/sitemap.xml
+Sitemap: https://mahdi-mortazavi.github.io/Mahdi-mortazavi/sitemap.xml

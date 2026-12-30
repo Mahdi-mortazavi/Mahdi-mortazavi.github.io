@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How to make an animated GitHub profile README with your own name · Mahdi Mortazavi</title>
+    <meta name="description" content="GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.">
+    <meta name="author" content="Mahdi Mortazavi">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141417" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/">
+    <link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/">
+    <link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/">
+    <link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/">
+    <link rel="alternate" type="application/rss+xml" title="Mahdi Mortazavi · Blog" href="https://mahdi-mortazavi.github.io/blog/rss.xml">
+    <link rel="icon" type="image/png" href="/avatar.png">
+    <link rel="apple-touch-icon" href="/avatar.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Mahdi Mortazavi">
+    <meta property="og:title" content="How to make an animated GitHub profile README with your own name · Mahdi Mortazavi">
+    <meta property="og:description" content="GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.">
+    <meta property="og:url" content="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fa_IR">
+    <meta property="og:image" content="https://mahdi-mortazavi.github.io/images/blog/animated-github-profile-readme.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to make an animated GitHub profile README with your own name · Mahdi Mortazavi">
+    <meta name="twitter:description" content="GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.">
+    <meta name="twitter:image" content="https://mahdi-mortazavi.github.io/images/blog/animated-github-profile-readme.webp">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:author" content="https://mahdi-mortazavi.github.io/about/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/#post","headline":"How to make an animated GitHub profile README with your own name","description":"GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"en","url":"https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/","mainEntityOfPage":"https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/","image":"https://mahdi-mortazavi.github.io/images/blog/animated-github-profile-readme.webp","keywords":"GitHub, SVG, open source","wordCount":610,"author":{"@id":"https://mahdi-mortazavi.github.io/#person","@type":"Person","name":"Mahdi Mortazavi","url":"https://mahdi-mortazavi.github.io/about/"},"publisher":{"@id":"https://mahdi-mortazavi.github.io/#person"},"isPartOf":{"@id":"https://mahdi-mortazavi.github.io/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mahdi-mortazavi.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://mahdi-mortazavi.github.io/blog/"},{"@type":"ListItem","position":3,"name":"How to make an animated GitHub profile README with your own name","item":"https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/"}]}]}</script>
+    <style>:root{color-scheme:light dark;--bg:#fbfbfd;--surface:#fff;--text:#1d1d1f;--text-2:#45454b;--text-3:#6e6e76;--line:rgb(0 0 0/.09);--accent:#0a6cff;--code:#f4f4f7;--green:#137336}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--surface:#1c1c20;--text:#f2f2f5;--text-2:#c8c8cf;--text-3:#9a9aa3;--line:rgb(255 255 255/.1);--accent:#4a9bff;--code:#232328;--green:#3ccf6a}}
+@font-face{font-family:Vazirmatn;src:url(/assets/fonts/vazirmatn-400.woff2) format("woff2");font-weight:100 599;font-display:swap;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Vazirmatn;src:url(/assets/fonts/vazirmatn-700.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Vazirmatn,sans-serif}
+[lang=fa] body,body [lang=fa]{font-family:Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.9}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+.bar{max-width:960px;margin:0 auto;padding:20px 24px 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;font-size:15px}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.bar nav a{color:var(--text-2)}.bar nav a[aria-current]{color:var(--text);font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--text)}
+.brand img{width:32px;height:32px;border-radius:50%}
+main{max-width:960px;margin:0 auto;padding:44px 24px 64px}
+main.narrow{max-width:760px}
+h1,h2,h3{line-height:1.25;letter-spacing:-.02em;text-wrap:balance;color:var(--text)}
+[lang=fa] h1,[lang=fa] h2,[lang=fa] h3{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:normal}
+h1{font-size:clamp(32px,6vw,48px);margin:8px 0 14px}
+h2{font-size:24px;margin:48px 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--text-3);font-size:14px;margin:0}
+.lede{font-size:19px;color:var(--text-2);margin:0 0 28px;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:16px 0 0;list-style:none}
+.tags li{font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--text-2)}
+.cover{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0 32px}
+.prose{color:var(--text-2)}
+.prose p{max-width:68ch}
+.prose h2{font-size:26px;margin:44px 0 12px}
+.prose h3{font-size:20px;margin:32px 0 10px}
+.prose img{border-radius:12px;border:1px solid var(--line)}
+.prose figure{margin:28px 0}.prose figcaption{font-size:14px;color:var(--text-3);text-align:center;margin-top:8px}
+.prose blockquote{margin:28px 0;padding:0 28px;font-size:1.12em;color:var(--text)}
+.prose code{font:0.88em ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--code);padding:2px 6px;border-radius:6px}
+.prose pre{background:var(--code);padding:16px 18px;border-radius:12px;overflow:auto;line-height:1.55;text-align:left}
+.prose pre code{background:none;padding:0;font-size:14px}
+.prose hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.table-wrap{overflow-x:auto;margin:24px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:15px}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start}
+.list{list-style:none;padding:0;margin:24px 0 0}
+.list li{padding:22px 0;border-top:1px solid var(--line)}
+.list h3{font-size:21px;margin:4px 0 6px}
+.list h3 a{color:var(--text)}
+.list p{margin:0;color:var(--text-2)}
+.badge{font-size:12px;padding:1px 8px;border-radius:6px;background:var(--code);color:var(--text-2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;font-size:15px;font-weight:600;background:var(--code);color:var(--text)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero img{width:132px;height:132px;border-radius:50%;border:1px solid var(--line)}
+.hero h1{margin:0 0 6px}
+.hero .lede{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:26px 22px;list-style:none;padding:0;margin:24px 0 0}
+.card a{display:block;color:inherit}
+.card a:hover{text-decoration:none}
+.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--code)}
+.card h3{font-size:19px;margin:12px 0 2px}
+.card a:hover h3{color:var(--accent)}
+.card p{margin:0;font-size:15px;color:var(--text-2)}
+.card .meta{margin-top:6px;font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px 24px;margin:0;padding:18px 0;border-block:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--text-3)}.facts dd{margin:0;font-weight:550}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px 26px;margin:0}
+.features dt{font-weight:650;color:var(--text)}.features dd{margin:4px 0 0;color:var(--text-2);font-size:16px}
+.bullets{padding-inline-start:22px;color:var(--text-2)}.bullets li+li{margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin:0}
+.shots figure{margin:0}.shots img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+.shots figcaption{font-size:14px;color:var(--text-3);margin-top:6px}
+.skills{margin:0;display:grid;gap:10px}
+.skills div{display:grid;grid-template-columns:130px 1fr;gap:12px}
+.skills dt{color:var(--text-3);font-size:15px}.skills dd{margin:0;color:var(--text-2)}
+.next{display:block;margin-top:52px;padding-top:24px;border-top:1px solid var(--line);color:var(--text)}
+.next span{display:block;font-size:14px;color:var(--text-3)}
+.next strong{font-size:26px}
+.foot{max-width:960px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:var(--text-3)}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+@media (max-width:560px){.skills div{grid-template-columns:1fr;gap:0}.hero img{width:96px;height:96px}}</style>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/#/blog/animated-github-profile-readme"><img src="/images/me-avatar.webp" alt="" width="32" height="32">Mahdi Mortazavi</a>
+      <nav aria-label="Main">
+        <a href="/about/">About</a>
+        <a href="/p/">Projects</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/fa/blog/animated-github-profile-readme/" lang="fa" hreflang="fa">فارسی</a>
+      </nav>
+    </header>
+    <main class="narrow">
+      <article>
+        <p class="meta">
+          <time datetime="2026-12-30">December 30, 2026</time>
+          <span>3 min read</span>
+          
+        </p>
+        <h1>How to make an animated GitHub profile README with your own name</h1>
+        <p class="lede">GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.</p>
+        <img class="cover" src="/images/blog/animated-github-profile-readme.webp" alt="The name MAHDI spelled in black dots on an orange background, with the busiest days in white" width="1600" height="900">
+        <div class="prose">
+<p>Your GitHub profile has one place where you control the design: the README of the repository named after you. Most profiles fill it with badges and statistics cards. You can also make it move, with a picture drawn from your own work.</p>
+<h2 id="what-github-allows-in-a-readme">What GitHub allows in a README</h2>
+<p>A README is cleaned before it is shown. Scripts, styles and embedded pages are removed. Images stay, and an SVG file is an image that can carry its own animation. That leaves one simple rule: anything you want to move has to be worked out in advance and written into the file.</p>
+<p>This is also why a mouse can&#39;t affect it. The picture plays, but it can&#39;t react.</p>
+<h2 id="the-quick-way">The quick way</h2>
+<p>I made a small free tool for this, called <a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/">Dots</a>. Every dot is one day of your last year on GitHub. The days spell your name, line up as your contribution calendar, then count your contributions.</p>
+<ol>
+<li>Open <a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/">Dots</a> and type your name and GitHub username.</li>
+<li>Pick a colour.</li>
+<li>Download the file and add it to your README like any other image.</li>
+</ol>
+<p>You can type a name in Persian, Greek or Japanese too. The page reads the letters from the fonts on your device.</p>
+<h2 id="the-version-that-updates-every-day">The version that updates every day</h2>
+<p>A downloaded file stays as it was on that day. To keep it current, let GitHub Actions redraw it. In your profile repository, add <code>.github/workflows/dots.yml</code>:</p>
+<pre dir="ltr"><code class="language-yaml">name: Dots
+on:
+  schedule: [{ cron: &quot;23 5 * * *&quot; }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: Mahdi-mortazavi/Mahdi-mortazavi/dots@main
+        with:
+          name: &quot;Your Name&quot;
+          color: tomato
+      - run: |
+          git config user.name &quot;github-actions[bot]&quot;
+          git config user.email &quot;github-actions[bot]@users.noreply.github.com&quot;
+          git add dots
+          git diff --cached --quiet || (git commit -m &quot;Draw today&quot; &amp;&amp; git push)</code></pre>
+<p>Open the <strong>Actions</strong> tab, choose <strong>Dots</strong> and press <strong>Run workflow</strong>. Then put this at the top of <code>README.md</code>:</p>
+<pre dir="ltr"><code class="language-html">&lt;picture&gt;
+  &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;dots/dots-still.svg&quot; /&gt;
+  &lt;source media=&quot;(max-width: 699px)&quot; srcset=&quot;dots/dots-phone.svg&quot; /&gt;
+  &lt;img src=&quot;dots/dots.svg&quot; width=&quot;100%&quot; alt=&quot;Your Name, drawn with a year of GitHub contributions&quot; /&gt;
+&lt;/picture&gt;</code></pre>
+<p>The first line shows a still picture to people who have asked their device for less motion. The second gives phones a taller version, because a wide banner is unreadable on a small screen.</p>
+<h2 id="what-it-can-39-t-do-yet">What it can&#39;t do yet</h2>
+<ul>
+<li>The daily Action draws Latin letters only. For other alphabets, download the file from the page.</li>
+<li>The Action is new. If it fails on your repository, <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new/choose" target="_blank" rel="noopener noreferrer">tell me what the log says</a>.</li>
+<li>To preview your year, the page asks a public contributions service for it. Leave the username empty and nothing is sent. The Action asks GitHub directly.</li>
+</ul>
+<h2 id="if-you-would-rather-build-your-own">If you would rather build your own</h2>
+<p>Three things took me the longest to learn:</p>
+<ul>
+<li><strong>Draw text as outlines.</strong> An image in a README can&#39;t load a web font, so ordinary text falls back to whatever the reader has.</li>
+<li><strong>Give phones their own file.</strong> The <code>&lt;picture&gt;</code> element works in a README, and it is the only way to change the layout by screen size.</li>
+<li><strong>Write the important words as real text too.</strong> Search engines and screen readers don&#39;t read the letters inside a picture.</li>
+</ul>
+<p>You can see mine running at the top of <a href="https://github.com/Mahdi-mortazavi" target="_blank" rel="noopener noreferrer">my GitHub profile</a>, and <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/dots" target="_blank" rel="noopener noreferrer">the code is open</a>.</p>
+
+        </div>
+        <ul class="tags"><li>GitHub</li><li>SVG</li><li>open source</li></ul>
+        <p class="btns">
+          <a class="btn" href="/blog/">All posts</a>
+          <a class="btn" href="/#/blog/animated-github-profile-readme">Open in the desktop</a>
+          <a class="btn" href="/fa/blog/animated-github-profile-readme/" lang="fa">Read in Persian</a>
+        </p>
+      </article>
+    </main>
+    <footer class="foot">
+      <span>© 2026 Mahdi Mortazavi</span>
+      <nav aria-label="Links">
+        <a href="/#/blog/animated-github-profile-readme">Open the desktop</a>
+        <a href="https://github.com/Mahdi-mortazavi" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/mahdimortazavidev" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://t.me/Mahdi_mortazavi1" rel="me noopener" target="_blank">Telegram</a>
+        <a href="https://t.me/Startup_legend" rel="me noopener" target="_blank">Startup Legend</a>
+        <a href="mailto:mahdi.mortazavi.135@gmail.com">Email</a>
+        <a href="/blog/rss.xml">RSS</a>
+      </nav>
+    </footer>
+  </body>
+</html>
