@@ -52,6 +52,72 @@ Agent:  → otp_wait(sender=&quot;BANKDEMO&quot;, timeout_s=60)
 ]]></content:encoded>
     </item>
     <item>
+      <title>How to make an animated GitHub profile README with your own name</title>
+      <link>https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/</link>
+      <guid isPermaLink="true">https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <description>GitHub strips scripts from a README but still plays SVG animation. Here is how to use that to turn a year of your contributions into your name, free and without a token.</description>
+      <category>GitHub</category>
+      <category>SVG</category>
+      <category>open source</category>
+      <content:encoded><![CDATA[<p>Your GitHub profile has one place where you control the design: the README of the repository named after you. Most profiles fill it with badges and statistics cards. You can also make it move, with a picture drawn from your own work.</p>
+<h2 id="what-github-allows-in-a-readme">What GitHub allows in a README</h2>
+<p>A README is cleaned before it is shown. Scripts, styles and embedded pages are removed. Images stay, and an SVG file is an image that can carry its own animation. That leaves one simple rule: anything you want to move has to be worked out in advance and written into the file.</p>
+<p>This is also why a mouse can&#39;t affect it. The picture plays, but it can&#39;t react.</p>
+<h2 id="the-quick-way">The quick way</h2>
+<p>I made a small free tool for this, called <a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/">Dots</a>. Every dot is one day of your last year on GitHub. The days spell your name, line up as your contribution calendar, then count your contributions.</p>
+<ol>
+<li>Open <a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/">Dots</a> and type your name and GitHub username.</li>
+<li>Pick a colour.</li>
+<li>Download the file and add it to your README like any other image.</li>
+</ol>
+<p>You can type a name in Persian, Greek or Japanese too. The page reads the letters from the fonts on your device.</p>
+<h2 id="the-version-that-updates-every-day">The version that updates every day</h2>
+<p>A downloaded file stays as it was on that day. To keep it current, let GitHub Actions redraw it. In your profile repository, add <code>.github/workflows/dots.yml</code>:</p>
+<pre dir="ltr"><code class="language-yaml">name: Dots
+on:
+  schedule: [{ cron: &quot;23 5 * * *&quot; }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: Mahdi-mortazavi/Mahdi-mortazavi/dots@main
+        with:
+          name: &quot;Your Name&quot;
+          color: tomato
+      - run: |
+          git config user.name &quot;github-actions[bot]&quot;
+          git config user.email &quot;github-actions[bot]@users.noreply.github.com&quot;
+          git add dots
+          git diff --cached --quiet || (git commit -m &quot;Draw today&quot; &amp;&amp; git push)</code></pre>
+<p>Open the <strong>Actions</strong> tab, choose <strong>Dots</strong> and press <strong>Run workflow</strong>. Then put this at the top of <code>README.md</code>:</p>
+<pre dir="ltr"><code class="language-html">&lt;picture&gt;
+  &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;dots/dots-still.svg&quot; /&gt;
+  &lt;source media=&quot;(max-width: 699px)&quot; srcset=&quot;dots/dots-phone.svg&quot; /&gt;
+  &lt;img src=&quot;dots/dots.svg&quot; width=&quot;100%&quot; alt=&quot;Your Name, drawn with a year of GitHub contributions&quot; /&gt;
+&lt;/picture&gt;</code></pre>
+<p>The first line shows a still picture to people who have asked their device for less motion. The second gives phones a taller version, because a wide banner is unreadable on a small screen.</p>
+<h2 id="what-it-can-39-t-do-yet">What it can&#39;t do yet</h2>
+<ul>
+<li>The daily Action draws Latin letters only. For other alphabets, download the file from the page.</li>
+<li>The Action is new. If it fails on your repository, <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new/choose" target="_blank" rel="noopener noreferrer">tell me what the log says</a>.</li>
+<li>To preview your year, the page asks a public contributions service for it. Leave the username empty and nothing is sent. The Action asks GitHub directly.</li>
+</ul>
+<h2 id="if-you-would-rather-build-your-own">If you would rather build your own</h2>
+<p>Three things took me the longest to learn:</p>
+<ul>
+<li><strong>Draw text as outlines.</strong> An image in a README can&#39;t load a web font, so ordinary text falls back to whatever the reader has.</li>
+<li><strong>Give phones their own file.</strong> The <code>&lt;picture&gt;</code> element works in a README, and it is the only way to change the layout by screen size.</li>
+<li><strong>Write the important words as real text too.</strong> Search engines and screen readers don&#39;t read the letters inside a picture.</li>
+</ul>
+<p>You can see mine running at the top of <a href="https://github.com/Mahdi-mortazavi" target="_blank" rel="noopener noreferrer">my GitHub profile</a>, and <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/dots" target="_blank" rel="noopener noreferrer">the code is open</a>.</p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>You made 20% profit. Can you still restock the shelf?</title>
       <link>https://mahdi-mortazavi.github.io/blog/real-profit-after-inflation/</link>
       <guid isPermaLink="true">https://mahdi-mortazavi.github.io/blog/real-profit-after-inflation/</guid>

@@ -52,6 +52,72 @@ Agent:  → otp_wait(sender=&quot;BANKDEMO&quot;, timeout_s=60)
 ]]></content:encoded>
     </item>
     <item>
+      <title>چطور برای پروفایل گیت‌هاب یک هدر متحرک با اسم خودمان بسازیم؟</title>
+      <link>https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/</link>
+      <guid isPermaLink="true">https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <description>گیت‌هاب اسکریپت‌ها را از README حذف می‌کند، اما انیمیشن SVG را پخش می‌کند. اینجا می‌خوانید چطور با همین، یک سال فعالیتتان را رایگان و بدون توکن به شکل اسم خودتان درآورید.</description>
+      <category>گیت‌هاب</category>
+      <category>SVG</category>
+      <category>متن‌باز</category>
+      <content:encoded><![CDATA[<p>پروفایل گیت‌هاب یک جا دارد که طراحی‌اش دست خودتان است: فایل README ریپویی که هم‌نام شماست. بیشتر پروفایل‌ها آن را با نشان و کارت آمار پر می‌کنند. می‌شود متحرکش هم کرد؛ با تصویری که از کار خودتان کشیده شده است.</p>
+<h2 id="گیت-هاب-در-readme-چه-چیزی-را-اجازه-می-دهد">گیت‌هاب در README چه چیزی را اجازه می‌دهد؟</h2>
+<p>گیت‌هاب README را پیش از نمایش پاک‌سازی می‌کند. اسکریپت، استایل و صفحه‌ی جاسازی‌شده حذف می‌شوند، اما تصویر می‌ماند؛ و فایل SVG تصویری است که می‌تواند انیمیشن خودش را همراه داشته باشد. پس قاعده ساده است: هر حرکتی باید از قبل حساب و داخل فایل نوشته شده باشد.</p>
+<p>به همین دلیل موس هم روی آن اثری ندارد. تصویر پخش می‌شود، ولی واکنش نشان نمی‌دهد.</p>
+<h2 id="راه-سریع">راه سریع</h2>
+<p>برای این کار یک ابزار کوچک و رایگان ساخته‌ام به نام <a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/">Dots</a>. هر نقطه یک روز از سال گذشته‌ی شما در گیت‌هاب است. روزها اسمتان را می‌سازند، بعد به شکل تقویم فعالیت صف می‌کشند و در آخر تعداد مشارکت‌هایتان را نشان می‌دهند.</p>
+<ol>
+<li><a href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/">Dots</a> را باز کنید و اسم و نام کاربری گیت‌هابتان را بنویسید.</li>
+<li>یک رنگ انتخاب کنید.</li>
+<li>فایل را دانلود کنید و مثل هر تصویر دیگری در README بگذارید.</li>
+</ol>
+<p>اسم فارسی هم کار می‌کند. صفحه شکل حروف را از فونت‌های دستگاه خودتان می‌خواند.</p>
+<h2 id="نسخه-ای-که-هر-روز-به-روز-می-شود">نسخه‌ای که هر روز به‌روز می‌شود</h2>
+<p>فایل دانلودشده در همان روز می‌ماند. برای اینکه تازه بماند، بگذارید GitHub Actions هر روز دوباره آن را بکشد. در ریپوی پروفایلتان فایل <code>.github/workflows/dots.yml</code> را بسازید:</p>
+<pre dir="ltr"><code class="language-yaml">name: Dots
+on:
+  schedule: [{ cron: &quot;23 5 * * *&quot; }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: Mahdi-mortazavi/Mahdi-mortazavi/dots@main
+        with:
+          name: &quot;Your Name&quot;
+          color: tomato
+      - run: |
+          git config user.name &quot;github-actions[bot]&quot;
+          git config user.email &quot;github-actions[bot]@users.noreply.github.com&quot;
+          git add dots
+          git diff --cached --quiet || (git commit -m &quot;Draw today&quot; &amp;&amp; git push)</code></pre>
+<p>به بخش <strong>Actions</strong> بروید، <strong>Dots</strong> را انتخاب کنید و <strong>Run workflow</strong> را بزنید. بعد این را بالای <code>README.md</code> بگذارید:</p>
+<pre dir="ltr"><code class="language-html">&lt;picture&gt;
+  &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;dots/dots-still.svg&quot; /&gt;
+  &lt;source media=&quot;(max-width: 699px)&quot; srcset=&quot;dots/dots-phone.svg&quot; /&gt;
+  &lt;img src=&quot;dots/dots.svg&quot; width=&quot;100%&quot; alt=&quot;Your Name, drawn with a year of GitHub contributions&quot; /&gt;
+&lt;/picture&gt;</code></pre>
+<p>خط اول به کسانی که روی دستگاهشان حرکت کمتر خواسته‌اند تصویر ثابت نشان می‌دهد. خط دوم نسخه‌ی بلندتری به گوشی می‌دهد، چون بنر پهن روی صفحه‌ی کوچک خوانده نمی‌شود.</p>
+<h2 id="فعلا-چه-کاری-نمی-کند">فعلاً چه کاری نمی‌کند؟</h2>
+<ul>
+<li>اکشن روزانه فقط حروف لاتین را می‌کشد. برای اسم فارسی، فایل را از خود صفحه دانلود کنید.</li>
+<li>این اکشن تازه است. اگر روی ریپوی شما خطا داد، <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/issues/new/choose" target="_blank" rel="noopener noreferrer">متن خطا را برایم بفرستید</a>.</li>
+<li>صفحه برای نمایش سال شما از یک سرویس عمومی می‌پرسد. اگر نام کاربری را خالی بگذارید چیزی فرستاده نمی‌شود. اکشن مستقیم از خود گیت‌هاب می‌پرسد.</li>
+</ul>
+<h2 id="اگر-می-خواهید-خودتان-بسازید">اگر می‌خواهید خودتان بسازید</h2>
+<p>سه چیز بیشترین وقت را از من گرفت:</p>
+<ul>
+<li><strong>متن را به شکل طرح برداری بکشید.</strong> تصویر داخل README نمی‌تواند فونت وب بارگذاری کند و متن معمولی با هر فونتی که خواننده دارد نشان داده می‌شود.</li>
+<li><strong>برای گوشی فایل جدا بسازید.</strong> تگ <code>&lt;picture&gt;</code> در README کار می‌کند و تنها راه تغییر چیدمان بر اساس اندازه‌ی صفحه است.</li>
+<li><strong>حرف‌های مهم را به شکل متن واقعی هم بنویسید.</strong> موتورهای جست‌وجو و صفحه‌خوان‌ها حروف داخل تصویر را نمی‌خوانند.</li>
+</ul>
+<p>نمونه‌ی خودم بالای <a href="https://github.com/Mahdi-mortazavi" target="_blank" rel="noopener noreferrer">پروفایل گیت‌هابم</a> در حال اجراست و <a href="https://github.com/Mahdi-mortazavi/Mahdi-mortazavi/tree/main/dots" target="_blank" rel="noopener noreferrer">کدش هم باز است</a>.</p>
+]]></content:encoded>
+    </item>
+    <item>
       <title>۲۰ درصد سود کردی؛ هنوز می‌توانی همان جنس را دوباره بخری؟</title>
       <link>https://mahdi-mortazavi.github.io/fa/blog/real-profit-after-inflation/</link>
       <guid isPermaLink="true">https://mahdi-mortazavi.github.io/fa/blog/real-profit-after-inflation/</guid>

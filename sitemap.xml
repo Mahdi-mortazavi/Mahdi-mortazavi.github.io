@@ -110,6 +110,14 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://mahdi-mortazavi.github.io/images/blog/ai-agent-read-sms-mcp.webp</image:loc></image:image>
   </url>
+  <url><loc>https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/"/>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://mahdi-mortazavi.github.io/images/blog/animated-github-profile-readme.webp</image:loc></image:image>
+  </url>
   <url><loc>https://mahdi-mortazavi.github.io/blog/real-profit-after-inflation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/real-profit-after-inflation/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/real-profit-after-inflation/"/>
@@ -141,6 +149,14 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://mahdi-mortazavi.github.io/images/blog/ai-agent-read-sms-mcp.webp</image:loc></image:image>
   </url>
+  <url><loc>https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/animated-github-profile-readme/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/blog/animated-github-profile-readme/"/>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://mahdi-mortazavi.github.io/images/blog/animated-github-profile-readme.webp</image:loc></image:image>
+  </url>
   <url><loc>https://mahdi-mortazavi.github.io/fa/blog/real-profit-after-inflation/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/real-profit-after-inflation/"/>
     <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/real-profit-after-inflation/"/>
@@ -156,5 +172,19 @@
     <lastmod>2026-12-30</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://mahdi-mortazavi.github.io/images/blog/share-phone-vpn-with-pc.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/"/>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url><loc>https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/Mahdi-mortazavi/dots/"/>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>

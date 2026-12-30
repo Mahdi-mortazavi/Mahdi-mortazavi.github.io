@@ -43,6 +43,18 @@
   ]
  },
  {
+  "path": "/blog/animated-github-profile-readme/",
+  "alternates": {
+   "en": "/blog/animated-github-profile-readme/",
+   "fa": "/fa/blog/animated-github-profile-readme/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/animated-github-profile-readme.webp"
+  ]
+ },
+ {
   "path": "/blog/real-profit-after-inflation/",
   "alternates": {
    "en": "/blog/real-profit-after-inflation/",
@@ -85,6 +97,18 @@
   "priority": 0.6,
   "images": [
    "/images/blog/ai-agent-read-sms-mcp.webp"
+  ]
+ },
+ {
+  "path": "/fa/blog/animated-github-profile-readme/",
+  "alternates": {
+   "en": "/blog/animated-github-profile-readme/",
+   "fa": "/fa/blog/animated-github-profile-readme/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/animated-github-profile-readme.webp"
   ]
  },
  {
