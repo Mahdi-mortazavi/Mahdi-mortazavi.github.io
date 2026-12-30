@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>How to share your phone's internet, and its VPN, with a Windows PC · Mahdi Mortazavi</title>
+    <meta name="description" content="Hotspot and USB tethering usually leave the phone's VPN behind. Here is why, what to do about it without root, and where the limits are.">
+    <meta name="author" content="Mahdi Mortazavi">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141417" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/">
+    <link rel="alternate" hreflang="en" href="https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/">
+    <link rel="alternate" hreflang="fa" href="https://mahdi-mortazavi.github.io/fa/blog/share-phone-vpn-with-pc/">
+    <link rel="alternate" hreflang="x-default" href="https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/">
+    <link rel="alternate" type="application/rss+xml" title="Mahdi Mortazavi · Blog" href="https://mahdi-mortazavi.github.io/blog/rss.xml">
+    <link rel="icon" type="image/png" href="/avatar.png">
+    <link rel="apple-touch-icon" href="/avatar.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Mahdi Mortazavi">
+    <meta property="og:title" content="How to share your phone's internet, and its VPN, with a Windows PC · Mahdi Mortazavi">
+    <meta property="og:description" content="Hotspot and USB tethering usually leave the phone's VPN behind. Here is why, what to do about it without root, and where the limits are.">
+    <meta property="og:url" content="https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fa_IR">
+    <meta property="og:image" content="https://mahdi-mortazavi.github.io/images/blog/share-phone-vpn-with-pc.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to share your phone's internet, and its VPN, with a Windows PC · Mahdi Mortazavi">
+    <meta name="twitter:description" content="Hotspot and USB tethering usually leave the phone's VPN behind. Here is why, what to do about it without root, and where the limits are.">
+    <meta name="twitter:image" content="https://mahdi-mortazavi.github.io/images/blog/share-phone-vpn-with-pc.webp">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:author" content="https://mahdi-mortazavi.github.io/about/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/#post","headline":"How to share your phone's internet, and its VPN, with a Windows PC","description":"Hotspot and USB tethering usually leave the phone's VPN behind. Here is why, what to do about it without root, and where the limits are.","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"en","url":"https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/","mainEntityOfPage":"https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/","image":"https://mahdi-mortazavi.github.io/images/blog/share-phone-vpn-with-pc.webp","keywords":"relay, networking, WireGuard","wordCount":587,"author":{"@id":"https://mahdi-mortazavi.github.io/#person","@type":"Person","name":"Mahdi Mortazavi","url":"https://mahdi-mortazavi.github.io/about/"},"publisher":{"@id":"https://mahdi-mortazavi.github.io/#person"},"isPartOf":{"@id":"https://mahdi-mortazavi.github.io/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mahdi-mortazavi.github.io/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://mahdi-mortazavi.github.io/blog/"},{"@type":"ListItem","position":3,"name":"How to share your phone's internet, and its VPN, with a Windows PC","item":"https://mahdi-mortazavi.github.io/blog/share-phone-vpn-with-pc/"}]}]}</script>
+    <style>:root{color-scheme:light dark;--bg:#fbfbfd;--surface:#fff;--text:#1d1d1f;--text-2:#45454b;--text-3:#6e6e76;--line:rgb(0 0 0/.09);--accent:#0a6cff;--code:#f4f4f7;--green:#137336}
+@media (prefers-color-scheme:dark){:root{--bg:#141417;--surface:#1c1c20;--text:#f2f2f5;--text-2:#c8c8cf;--text-3:#9a9aa3;--line:rgb(255 255 255/.1);--accent:#4a9bff;--code:#232328;--green:#3ccf6a}}
+@font-face{font-family:Vazirmatn;src:url(/assets/fonts/vazirmatn-400.woff2) format("woff2");font-weight:100 599;font-display:swap;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Vazirmatn;src:url(/assets/fonts/vazirmatn-700.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Vazirmatn,sans-serif}
+[lang=fa] body,body [lang=fa]{font-family:Vazirmatn,Tahoma,system-ui,sans-serif;line-height:1.9}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+.bar{max-width:960px;margin:0 auto;padding:20px 24px 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;font-size:15px}
+.bar nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.bar nav a{color:var(--text-2)}.bar nav a[aria-current]{color:var(--text);font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--text)}
+.brand img{width:32px;height:32px;border-radius:50%}
+main{max-width:960px;margin:0 auto;padding:44px 24px 64px}
+main.narrow{max-width:760px}
+h1,h2,h3{line-height:1.25;letter-spacing:-.02em;text-wrap:balance;color:var(--text)}
+[lang=fa] h1,[lang=fa] h2,[lang=fa] h3{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:normal}
+h1{font-size:clamp(32px,6vw,48px);margin:8px 0 14px}
+h2{font-size:24px;margin:48px 0 14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--text-3);font-size:14px;margin:0}
+.lede{font-size:19px;color:var(--text-2);margin:0 0 28px;max-width:62ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:16px 0 0;list-style:none}
+.tags li{font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--text-2)}
+.cover{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:8px 0 32px}
+.prose{color:var(--text-2)}
+.prose p{max-width:68ch}
+.prose h2{font-size:26px;margin:44px 0 12px}
+.prose h3{font-size:20px;margin:32px 0 10px}
+.prose img{border-radius:12px;border:1px solid var(--line)}
+.prose figure{margin:28px 0}.prose figcaption{font-size:14px;color:var(--text-3);text-align:center;margin-top:8px}
+.prose blockquote{margin:28px 0;padding:0 28px;font-size:1.12em;color:var(--text)}
+.prose code{font:0.88em ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--code);padding:2px 6px;border-radius:6px}
+.prose pre{background:var(--code);padding:16px 18px;border-radius:12px;overflow:auto;line-height:1.55;text-align:left}
+.prose pre code{background:none;padding:0;font-size:14px}
+.prose hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.table-wrap{overflow-x:auto;margin:24px 0}
+.prose table{border-collapse:collapse;width:100%;font-size:15px}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start}
+.list{list-style:none;padding:0;margin:24px 0 0}
+.list li{padding:22px 0;border-top:1px solid var(--line)}
+.list h3{font-size:21px;margin:4px 0 6px}
+.list h3 a{color:var(--text)}
+.list p{margin:0;color:var(--text-2)}
+.badge{font-size:12px;padding:1px 8px;border-radius:6px;background:var(--code);color:var(--text-2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:10px;font-size:15px;font-weight:600;background:var(--code);color:var(--text)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;filter:brightness(1.05)}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hero img{width:132px;height:132px;border-radius:50%;border:1px solid var(--line)}
+.hero h1{margin:0 0 6px}
+.hero .lede{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:26px 22px;list-style:none;padding:0;margin:24px 0 0}
+.card a{display:block;color:inherit}
+.card a:hover{text-decoration:none}
+.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--code)}
+.card h3{font-size:19px;margin:12px 0 2px}
+.card a:hover h3{color:var(--accent)}
+.card p{margin:0;font-size:15px;color:var(--text-2)}
+.card .meta{margin-top:6px;font-size:13px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px 24px;margin:0;padding:18px 0;border-block:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--text-3)}.facts dd{margin:0;font-weight:550}
+.features{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px 26px;margin:0}
+.features dt{font-weight:650;color:var(--text)}.features dd{margin:4px 0 0;color:var(--text-2);font-size:16px}
+.bullets{padding-inline-start:22px;color:var(--text-2)}.bullets li+li{margin-top:8px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin:0}
+.shots figure{margin:0}.shots img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+.shots figcaption{font-size:14px;color:var(--text-3);margin-top:6px}
+.skills{margin:0;display:grid;gap:10px}
+.skills div{display:grid;grid-template-columns:130px 1fr;gap:12px}
+.skills dt{color:var(--text-3);font-size:15px}.skills dd{margin:0;color:var(--text-2)}
+.next{display:block;margin-top:52px;padding-top:24px;border-top:1px solid var(--line);color:var(--text)}
+.next span{display:block;font-size:14px;color:var(--text-3)}
+.next strong{font-size:26px}
+.foot{max-width:960px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;color:var(--text-3)}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+@media (max-width:560px){.skills div{grid-template-columns:1fr;gap:0}.hero img{width:96px;height:96px}}</style>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="/#/blog/share-phone-vpn-with-pc"><img src="/images/me-avatar.webp" alt="" width="32" height="32">Mahdi Mortazavi</a>
+      <nav aria-label="Main">
+        <a href="/about/">About</a>
+        <a href="/p/">Projects</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/fa/blog/share-phone-vpn-with-pc/" lang="fa" hreflang="fa">فارسی</a>
+      </nav>
+    </header>
+    <main class="narrow">
+      <article>
+        <p class="meta">
+          <time datetime="2026-12-30">December 30, 2026</time>
+          <span>3 min read</span>
+          
+        </p>
+        <h1>How to share your phone's internet, and its VPN, with a Windows PC</h1>
+        <p class="lede">Hotspot and USB tethering usually leave the phone's VPN behind. Here is why, what to do about it without root, and where the limits are.</p>
+        <img class="cover" src="/images/blog/share-phone-vpn-with-pc.webp" alt="Relay on an Android phone, showing one connected PC and its pairing code" width="1600" height="900">
+        <div class="prose">
+<p>Your phone is online through a VPN. You turn on the hotspot, connect the laptop, and the laptop goes online without the VPN. Nothing is broken. That is how tethering normally works.</p>
+<h2 id="why-the-vpn-stays-on-the-phone">Why the VPN stays on the phone</h2>
+<p>On Android, a VPN app captures the traffic of the apps on the phone. A laptop on the hotspot is not an app. Its traffic is forwarded by the system, and it usually leaves through the mobile connection directly, beside the VPN instead of through it.</p>
+<p>The usual workaround is a proxy app: it runs on the phone as an ordinary app, so its traffic does go through the VPN, and you point the PC at it. That works for a browser. It does not work for the games, calls and installers that ignore proxy settings.</p>
+<h2 id="turning-the-pc-into-one-more-app">Turning the PC into one more app</h2>
+<p><a href="/p/relay/">Relay</a> starts from the same idea and carries it down a layer. The phone runs a small WireGuard endpoint as a normal app. The PC runs a WireGuard client that routes the whole system through it. As far as the phone is concerned, everything the PC does is now traffic from one app, so the VPN picks it up like any other.</p>
+<p>Because it is a tunnel and not a proxy, it carries TCP and UDP for every program on the PC, with nothing to configure in each one.</p>
+<h2 id="setting-it-up">Setting it up</h2>
+<p>You need Android 8 or later and Windows 10 or 11. No root, and no account.</p>
+<ol>
+<li>Install Relay on the <a href="https://github.com/Mahdi-mortazavi/relay/releases/latest" target="_blank" rel="noopener noreferrer">phone and the PC</a>.</li>
+<li>Make sure the two can reach each other: the same Wi-Fi, the phone&#39;s hotspot or a USB cable.</li>
+<li>On the phone, tap <strong>Start Sharing</strong>.</li>
+<li>On the PC, click your phone in the list, or type the two digits it shows.</li>
+<li>On the phone, tap <strong>Allow</strong>.</li>
+</ol>
+<p>If the PC has no internet yet, open <strong>Settings → Connection → Put Relay on a PC</strong> on the phone. It fetches the installer and gives the PC an address to open it from.</p>
+<h2 id="if-the-vpn-app-is-strict">If the VPN app is strict</h2>
+<p>Most VPN apps need nothing more. Some do:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Your VPN app</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Has &quot;local network access&quot; or &quot;LAN access&quot;</td>
+<td>Turn it on</td>
+</tr>
+<tr>
+<td>Has a per-app list or a proxy-only mode</td>
+<td>Exclude Relay or switch to proxy-only, then restart the VPN</td>
+</tr>
+<tr>
+<td>Has neither, or Android&#39;s &quot;Block connections without VPN&quot; is on</td>
+<td>Use Relay&#39;s helper, in <strong>Settings → VPN help</strong></td>
+</tr>
+</tbody></table></div>
+<p>The helper is a small part of Relay that carries only the PC&#39;s connection past the VPN&#39;s block. The PC&#39;s traffic still leaves through the VPN.</p>
+<h2 id="what-it-can-39-t-do-yet">What it can&#39;t do yet</h2>
+<ul>
+<li>Some VPN apps carry only web traffic and let UDP out through the phone&#39;s own connection, so WebRTC can show your real address. <strong>Check the connection</strong> on the PC finds this, and <strong>Block what a VPN may let out</strong> stops it.</li>
+<li>The helper has been confirmed on one real phone, a Samsung Galaxy A73. Everything else ran on emulators with a test VPN. The <a href="https://github.com/Mahdi-mortazavi/relay/blob/main/docs/vpn-compat.md" target="_blank" rel="noopener noreferrer">compatibility notes</a> list what is proved and what is not.</li>
+<li>The Windows installer is not code-signed, so SmartScreen will warn you. Every release carries a <code>SHA256SUMS.txt</code> you can check the file against.</li>
+<li>There is no Linux or macOS client yet.</li>
+</ul>
+<p>If your VPN app doesn&#39;t work with it, <a href="https://github.com/Mahdi-mortazavi/relay/issues/new/choose" target="_blank" rel="noopener noreferrer">tell me which one</a>. Reports from real phones are what the project needs most.</p>
+
+        </div>
+        <ul class="tags"><li>relay</li><li>networking</li><li>WireGuard</li></ul>
+        <p class="btns">
+          <a class="btn" href="/blog/">All posts</a>
+          <a class="btn" href="/#/blog/share-phone-vpn-with-pc">Open in the desktop</a>
+          <a class="btn" href="/fa/blog/share-phone-vpn-with-pc/" lang="fa">Read in Persian</a>
+        </p>
+      </article>
+    </main>
+    <footer class="foot">
+      <span>© 2026 Mahdi Mortazavi</span>
+      <nav aria-label="Links">
+        <a href="/#/blog/share-phone-vpn-with-pc">Open the desktop</a>
+        <a href="https://github.com/Mahdi-mortazavi" rel="me noopener" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/mahdimortazavidev" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://t.me/Mahdi_mortazavi1" rel="me noopener" target="_blank">Telegram</a>
+        <a href="https://t.me/Startup_legend" rel="me noopener" target="_blank">Startup Legend</a>
+        <a href="mailto:mahdi.mortazavi.135@gmail.com">Email</a>
+        <a href="/blog/rss.xml">RSS</a>
+      </nav>
+    </footer>
+  </body>
+</html>
