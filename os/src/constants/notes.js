@@ -42,6 +42,7 @@ export const notes = [
         items: [
           "CTO & Head of Product at [Senagh](https://senagh.ir), an AI assistant for real-estate agents. [All my roles](app:notes/ventures).",
           "Shipping [Relay](app:safari/relay): share your phone's internet with your PC over an encrypted WireGuard tunnel. No root, no server, no account.",
+          "Letting AI agents use my phone safely with [Angaros](app:safari/angaros), an encrypted MCP server.",
           "Growing [Flow (تک‌نقطه)](app:safari/flow), an offline focus and habit app built on behavioral science.",
           "Helping shopkeepers price honestly with [Sooda](app:safari/sooda), a bilingual, offline profit calculator.",
           "Building everything in public: [every release, as it ships](/timeline/).",
@@ -157,6 +158,7 @@ export const notes = [
           { text: "Persian (RTL) version with the Jalali calendar", done: true },
           { text: "Live GitHub activity and star counts", done: true },
           { text: "Build-in-public release timeline", done: true },
+          { text: "A blog, and a music player with songs made in code", done: true },
           { text: "Write-ups on how each project was designed", done: false },
           { text: "More wallpapers and color themes", done: false },
         ],
@@ -190,6 +192,7 @@ export const notesFa = [
         items: [
           "مدیر فنی و مدیر محصول [ثناق](https://senagh.ir) هستم، دستیار هوش مصنوعی مشاوران املاک. [همه نقش‌هایم](app:notes/ventures).",
           "[ریلی](app:safari/relay) را منتشر می‌کنم: اینترنت گوشی را از راه تونل رمزنگاری‌شده WireGuard با کامپیوتر به اشتراک بگذارید؛ بدون روت، بدون سرور، بدون حساب.",
+          "با [آنگاروس](app:safari/angaros) گوشی‌ام را امن در اختیار ایجنت‌های هوش مصنوعی می‌گذارم؛ یک MCP سرور رمزشده.",
           "[تک‌نقطه](app:safari/flow) را رشد می‌دهم؛ اپ آفلاین تمرکز و عادت، ساخته‌شده بر پایه علم رفتار.",
           "با [سودا](app:safari/sooda) به کسبه کمک می‌کنم صادقانه قیمت بگذارند؛ ماشین‌حساب سود دوزبانه و آفلاین.",
           "همه‌چیز را در ملأعام می‌سازم: [هر نسخه، همان لحظه که منتشر می‌شود](/timeline/).",

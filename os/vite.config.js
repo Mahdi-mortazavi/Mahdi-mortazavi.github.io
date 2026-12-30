@@ -1,6 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import sitePlugin from "./plugins/site.js";
 import { resolve, dirname, join } from "path";
 import { fileURLToPath } from "url";
 import { createReadStream, existsSync, statSync } from "fs";
@@ -28,7 +29,7 @@ const serveSiteRoot = () => ({
 });
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), serveSiteRoot()],
+  plugins: [react(), tailwindcss(), serveSiteRoot(), sitePlugin()],
   resolve: {
     alias: {
       "#components": src("components"),

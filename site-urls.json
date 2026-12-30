@@ -1,0 +1,114 @@
+[
+ {
+  "path": "/about/",
+  "alternates": {
+   "en": "/about/",
+   "fa": "/fa/about/"
+  },
+  "priority": 0.9,
+  "images": [
+   "/images/me.webp"
+  ]
+ },
+ {
+  "path": "/fa/about/",
+  "alternates": {
+   "en": "/about/",
+   "fa": "/fa/about/"
+  },
+  "priority": 0.9,
+  "images": [
+   "/images/me.webp"
+  ]
+ },
+ {
+  "path": "/blog/",
+  "alternates": {
+   "en": "/blog/",
+   "fa": "/fa/blog/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.7
+ },
+ {
+  "path": "/blog/ai-agent-read-sms-mcp/",
+  "alternates": {
+   "en": "/blog/ai-agent-read-sms-mcp/",
+   "fa": "/fa/blog/ai-agent-read-sms-mcp/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/ai-agent-read-sms-mcp.webp"
+  ]
+ },
+ {
+  "path": "/blog/real-profit-after-inflation/",
+  "alternates": {
+   "en": "/blog/real-profit-after-inflation/",
+   "fa": "/fa/blog/real-profit-after-inflation/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/real-profit-after-inflation.webp"
+  ]
+ },
+ {
+  "path": "/blog/share-phone-vpn-with-pc/",
+  "alternates": {
+   "en": "/blog/share-phone-vpn-with-pc/",
+   "fa": "/fa/blog/share-phone-vpn-with-pc/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/share-phone-vpn-with-pc.webp"
+  ]
+ },
+ {
+  "path": "/fa/blog/",
+  "alternates": {
+   "en": "/blog/",
+   "fa": "/fa/blog/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.7
+ },
+ {
+  "path": "/fa/blog/ai-agent-read-sms-mcp/",
+  "alternates": {
+   "en": "/blog/ai-agent-read-sms-mcp/",
+   "fa": "/fa/blog/ai-agent-read-sms-mcp/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/ai-agent-read-sms-mcp.webp"
+  ]
+ },
+ {
+  "path": "/fa/blog/real-profit-after-inflation/",
+  "alternates": {
+   "en": "/blog/real-profit-after-inflation/",
+   "fa": "/fa/blog/real-profit-after-inflation/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/real-profit-after-inflation.webp"
+  ]
+ },
+ {
+  "path": "/fa/blog/share-phone-vpn-with-pc/",
+  "alternates": {
+   "en": "/blog/share-phone-vpn-with-pc/",
+   "fa": "/fa/blog/share-phone-vpn-with-pc/"
+  },
+  "lastmod": "2026-12-30",
+  "priority": 0.6,
+  "images": [
+   "/images/blog/share-phone-vpn-with-pc.webp"
+  ]
+ }
+]

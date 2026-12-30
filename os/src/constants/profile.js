@@ -13,7 +13,7 @@ export const profile = {
   role: "CTO · Full-Stack Engineer",
   title: "CTO & Head of Product · Full-Stack Engineer · Co-Founder",
   headline: "I solve the problem first and choose the technology second. Technology is an instrument, not an identity",
-  location: "Iran",
+  location: "Isfahan, Iran",
   timezone: "Asia/Tehran",
   email: "mahdi.mortazavi.135@gmail.com",
   phone: "+98 992 927 1926",
@@ -24,8 +24,8 @@ export const profile = {
   resumeUrl: "/files/mahdi-mortazavi-resume.pdf",
   availability: "Available now for remote work, full-time or contract",
   summary: [
-    "I solve the problem first and choose the technology second. I've designed, built and released six products across four different toolchains (Dart, Rust, Kotlin and TypeScript), because each problem demanded a different one. Technology is an instrument, not an identity.",
-    "Today I'm CTO & Head of Product at Senagh, an AI assistant for real-estate agents, and co-founder of a HealthTech startup working on cardiac early warning. Everything I ship on my own is open source, offline-first and private by design.",
+    "I solve the problem first and choose the technology second. I've designed, built and released eight open-source products in Dart, Rust, Kotlin, Python and TypeScript, because each problem demanded a different tool. Technology is an instrument, not an identity.",
+    "Today I'm CTO & Head of Product at Senagh, an AI assistant for real-estate agents, and co-founder and CTO of Zista Health, an AI-powered remote patient monitoring platform. Everything I ship on my own is open source, offline-first and private by design.",
   ],
 };
 
@@ -37,11 +37,11 @@ export const profileFa = {
   title: "مدیر فنی و مدیر محصول · توسعه‌دهنده فول‌استک · هم‌بنیان‌گذار",
   headline: "اول مسئله را حل می‌کنم، بعد ابزارش را انتخاب می‌کنم. تکنولوژی برای من ابزار است، نه هویت",
   resumeUrl: "/files/mahdi-mortazavi-resume-fa.pdf",
-  location: "ایران",
+  location: "اصفهان، ایران",
   availability: "همین حالا برای همکاری دورکاری آماده‌ام، تمام‌وقت یا پروژه‌ای",
   summary: [
-    "اول مسئله را حل می‌کنم، بعد ابزارش را انتخاب می‌کنم. تا امروز شش محصول را طراحی کرده‌ام، ساخته‌ام و منتشر کرده‌ام، با چهار زبان و ابزار متفاوت (Dart، Rust، Kotlin و TypeScript)، چون هر مسئله ابزار خودش را می‌خواست. تکنولوژی برای من ابزار است، نه هویت.",
-    "این روزها مدیر فنی و مدیر محصول ثناق هستم، دستیار هوش مصنوعی مشاوران املاک، و هم‌بنیان‌گذار یک استارتاپ سلامت در حوزه هشدار زودهنگام قلبی. هر چیزی که خودم منتشر می‌کنم متن‌باز، آفلاین‌محور و با حریم خصوصی از پایه است.",
+    "اول مسئله را حل می‌کنم، بعد ابزارش را انتخاب می‌کنم. تا امروز هشت محصول متن‌باز را طراحی کرده‌ام، ساخته‌ام و منتشر کرده‌ام، با Dart، Rust، Kotlin، Python و TypeScript، چون هر مسئله ابزار خودش را می‌خواست. تکنولوژی برای من ابزار است، نه هویت.",
+    "این روزها مدیر فنی و مدیر محصول ثناق هستم، دستیار هوش مصنوعی مشاوران املاک، و هم‌بنیان‌گذار و مدیر فنی Zista Health، سکوی پایش از راه دور بیماران با هوش مصنوعی. هر چیزی که خودم منتشر می‌کنم متن‌باز، آفلاین‌محور و با حریم خصوصی از پایه است.",
   ],
 };
 
@@ -51,6 +51,12 @@ export const socials = [
     label: "GitHub",
     handle: "@Mahdi-mortazavi",
     href: "https://github.com/Mahdi-mortazavi",
+  },
+  {
+    id: "linkedin",
+    label: "LinkedIn",
+    handle: "mahdimortazavidev",
+    href: "https://www.linkedin.com/in/mahdimortazavidev",
   },
   {
     id: "telegram",
@@ -97,7 +103,7 @@ export const skills = [
   },
   {
     category: "AI engineering",
-    items: ["Gemini API", "Multi-agent orchestration", "Temporal", "Windmill", "Agentic coding"],
+    items: ["MCP servers", "Gemini API", "Multi-agent orchestration", "Temporal", "Windmill", "Agentic coding"],
   },
   {
     category: "Product & design",
@@ -117,10 +123,10 @@ export const ventures = [
   },
   {
     id: "healthtech",
-    role: "Co-Founder",
-    name: "HealthTech startup",
-    what: "Cardiac early warning",
-    text: "Building software for the early detection and prevention of heart attack, a problem where a few minutes of warning is the difference between saving someone and losing them. I work on product architecture and the signal pipeline.",
+    role: "Co-Founder & CTO",
+    name: "Zista Health",
+    what: "Remote patient monitoring",
+    text: "AI-powered remote patient monitoring, from the wearable to the apps. I lead engineering and product.",
   },
   {
     id: "admobify",
@@ -147,10 +153,10 @@ export const venturesFa = {
     text: "مسئول فنی و محصولِ یک دستیار مبتنی بر AI Agent برای مشاوران املاک. سیستم نیمه‌ی تکراری کار را برمی‌دارد تا مشاور وقتش را با مشتری بگذراند. معماری سیستم، طراحی ایجنت‌ها و مسیر محصول با من است.",
   },
   healthtech: {
-    role: "هم‌بنیان‌گذار",
-    name: "استارتاپ سلامت",
-    what: "هشدار زودهنگام قلبی",
-    text: "نرم‌افزاری می‌سازیم که سکته‌ی قلبی را زودتر تشخیص بدهد و از آن پیشگیری کند. در این مسئله، چند دقیقه هشدارِ زودتر یعنی فاصله‌ی میان نجات یک نفر و از دست دادن او. من روی معماری محصول و پردازش سیگنال کار می‌کنم.",
+    role: "هم‌بنیان‌گذار و مدیر فنی",
+    name: "Zista Health",
+    what: "پایش از راه دور بیماران",
+    text: "پایش از راه دور بیماران با هوش مصنوعی، از پوشیدنی تا اپ‌ها. مهندسی و محصول را من هدایت می‌کنم.",
   },
   admobify: {
     role: "هم‌بنیان‌گذار",
@@ -180,3 +186,14 @@ export const funFactsFa = [
   "حریم خصوصی از دل معماری می‌آید، نه از متن سیاست‌نامه. اگر قابلیتی به سرور، حساب کاربری یا ردیاب نیاز داشته باشد، باید ثابتش کند.",
   "یک مسئله‌ی سخت برایم بفرستید؛ ظرف یک روز می‌گویم می‌توانم حلش کنم یا نه، و از کجا شروع می‌کنم.",
 ];
+
+// Persian product names, for the static /fa/about/ page.
+export const projectNamesFa = {
+  relay: "ریلی",
+  angaros: "آنگاروس",
+  flow: "تک‌نقطه",
+  sooda: "سودا",
+  nava: "نوا",
+  purify: "پیوریفای",
+  overrun: "اورران",
+};

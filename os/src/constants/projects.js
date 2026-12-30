@@ -10,6 +10,7 @@ export const SITE = "https://mahdi-mortazavi.github.io";
 
 export const projectCategories = [
   { id: "all", label: "All" },
+  { id: "ai", label: "AI" },
   { id: "mobile", label: "Mobile" },
   { id: "desktop", label: "Desktop" },
   { id: "web", label: "Web & games" },
@@ -38,6 +39,32 @@ const CASE_STUDIES = {
     links: [
       { label: "Download", href: `${GH}/relay/releases/latest`, kind: "live" },
       { label: "Source", href: `${GH}/relay`, kind: "source" },
+    ],
+  },
+  angaros: {
+    title: "Angaros",
+    kind: "Android app + MCP server",
+    category: "ai",
+    year: "2026",
+    status: "Open source",
+    rtl: true,
+    description: [
+      "AI agents can already read your email, calendar and files. The one device that holds your one-time codes, bank alerts and missed calls was still out of reach, or reachable only through an SMS gateway in someone else's cloud. Angaros closes that gap: ask your agent for the login code you just requested, and it waits for the text and reads it to you.",
+      "The phone and the computer share a key by QR code. Between them sits a relay you deploy to your own Cloudflare account, about 100 lines of JavaScript that only ever stores ciphertext. Both ends poll out over HTTPS, so there are no open ports and nothing to configure on the router.",
+    ],
+    highlights: [
+      "22 typed MCP tools, plus a CLI, a Python SDK and a local REST API.",
+      "Messages are sealed with AES-256-GCM before they leave the phone; the relay cannot decrypt them.",
+      "SMS text is treated as untrusted input, because anyone can text you a prompt injection.",
+      "Every SMS an agent sends lands in a hash-chained audit log on both devices, with the agent's name.",
+      "Full-text search over 11,811 messages in 2 to 23 ms, normalising Persian, Arabic and English letters and digits.",
+      "Honest limits: tested on one phone so far, SMS only, Android only, and not on Google Play.",
+    ],
+    stack: ["Python", "Kotlin", "Jetpack Compose", "Cloudflare Workers", "D1", "MCP", "SQLite FTS"],
+    links: [
+      { label: "Documentation", href: `${SITE}/angaros/`, kind: "live" },
+      { label: "Download", href: `${GH}/angaros/releases/latest`, kind: "live" },
+      { label: "Source", href: `${GH}/angaros`, kind: "source" },
     ],
   },
   flow: {

@@ -19,7 +19,7 @@ import { useDeepLink } from "./hooks/useDeepLink";
 import { useMobileBackNavigation } from "./hooks/useMobileBackNavigation";
 import { openApp } from "./lib/actions";
 import { useApplyLocale } from "./i18n/useApplyLocale";
-import { useT } from "./i18n";
+import { useLocale, useT } from "./i18n";
 
 // Right-click on the bare desktop (not on icons or widgets) opens its menu.
 const onDesktopContextMenu = (e) => {
@@ -32,6 +32,7 @@ const App = () => {
   useApplyTheme();
   useApplyLocale();
   const t = useT();
+  const fa = useLocale() === "fa" ? "/fa" : "";
   const isMobile = useIsMobile();
   useGlobalShortcuts(isMobile);
   useMobileBackNavigation(isMobile);
@@ -43,6 +44,15 @@ const App = () => {
       <button type="button" className="skip-link" onClick={() => openApp("safari")}>
         {t("skip")}
       </button>
+
+      {/* The desktop is buttons; these are real links, for screen readers, for
+          crawlers and for anyone who would rather have plain pages. */}
+      <nav className="sr-only" aria-label={t("nav.pages")}>
+        <a href={`${fa}/about/`}>{t("nav.about")}</a>
+        <a href={`${fa}/blog/`}>{t("blog.title")}</a>
+        <a href="/p/">{t("nav.projects")}</a>
+        <a href="/timeline/">{t("nav.timeline")}</a>
+      </nav>
 
       {isMobile ? (
         <MobileHome />
