@@ -104,6 +104,8 @@ export const ui = {
     "win.back": "Back",
     "win.backTo": "Back to {label}",
     "win.loading": "Loading",
+    "win.crashed": "This window could not open. Reloading the page usually fixes it.",
+    "win.reload": "Reload",
 
     "spotlight.placeholder": "Search projects, apps, notes…",
     "spotlight.aria": "Spotlight search",
@@ -267,6 +269,7 @@ export const ui = {
     "contact.phone": "phone",
     "contact.website": "website",
     "contact.github": "github",
+    "contact.linkedin": "linkedin",
     "contact.channel": "channel",
     "contact.whatsapp": "whatsapp",
     "contact.telegram": "telegram",
@@ -498,6 +501,8 @@ export const ui = {
     "win.back": "بازگشت",
     "win.backTo": "بازگشت به {label}",
     "win.loading": "در حال بارگذاری",
+    "win.crashed": "این پنجره باز نشد. با بارگذاری دوباره‌ی صفحه معمولاً درست می‌شود.",
+    "win.reload": "بارگذاری دوباره",
 
     "spotlight.placeholder": "جستجوی پروژه‌ها، اپ‌ها، یادداشت‌ها…",
     "spotlight.aria": "جستجوی Spotlight",
@@ -661,6 +666,7 @@ export const ui = {
     "contact.phone": "تلفن",
     "contact.website": "وب‌سایت",
     "contact.github": "گیت‌هاب",
+    "contact.linkedin": "لینکدین",
     "contact.channel": "کانال",
     "contact.whatsapp": "واتساپ",
     "contact.telegram": "تلگرام",

@@ -1,4 +1,4 @@
-import { Copy, Github, Mail, Megaphone, MessageCircle, Phone, Send } from "lucide-react";
+import { Copy, Github, Link, Linkedin, Mail, Megaphone, MessageCircle, Phone, Send } from "lucide-react";
 import WindowHeader from "../components/window/WindowHeader";
 import Avatar from "../components/Avatar";
 import { useNow } from "../hooks/useNow";
@@ -6,7 +6,7 @@ import { copyEmail, openWindow } from "../lib/actions";
 import { useContent } from "../i18n/content";
 import { formatDate, useLocale, useT } from "../i18n";
 
-const ICONS = { github: Github, telegram: Send, whatsapp: MessageCircle, channel: Megaphone, email: Mail };
+const ICONS = { github: Github, linkedin: Linkedin, telegram: Send, whatsapp: MessageCircle, channel: Megaphone, email: Mail };
 
 const Contact = () => {
   const now = useNow();
@@ -89,7 +89,7 @@ const Contact = () => {
           {socials
             .filter((s) => s.id !== "email")
             .map((s) => {
-              const Icon = ICONS[s.id];
+              const Icon = ICONS[s.id] ?? Link;
               return (
                 <div key={s.id} className="contact-row">
                   <dt>{t(`contact.${s.id}`)}</dt>
