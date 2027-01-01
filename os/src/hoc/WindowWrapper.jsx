@@ -15,6 +15,7 @@ import { useT } from "../i18n";
 import { useIsMobile } from "../hooks/useMediaQuery";
 import { prefersReducedMotion } from "../lib/motion";
 import { WindowContext } from "../components/window/WindowContext";
+import WindowErrorBoundary from "../components/window/WindowErrorBoundary";
 import WindowFallback from "../components/window/WindowFallback";
 import {
   MENUBAR_H,
@@ -308,9 +309,11 @@ const WindowWrapper = (Component, windowKey) => {
           tabIndex={-1}
           onPointerDownCapture={onPointerDownCapture}
         >
-          <Suspense fallback={<WindowFallback title={title} />}>
-            <Component {...props} data={data} openCount={win.openCount} />
-          </Suspense>
+          <WindowErrorBoundary title={title} openCount={win.openCount}>
+            <Suspense fallback={<WindowFallback title={title} />}>
+              <Component {...props} data={data} openCount={win.openCount} />
+            </Suspense>
+          </WindowErrorBoundary>
           {!isMobile &&
             RESIZE_DIRS.map((dir) => (
               <div
